@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dino-green: #4a7c59;
+  --color-dino-green-light: #6db37e;
+  --color-dino-green-dark: #2d5a3a;
+  --color-dino-brown: #8b6f47;
+  --color-dino-brown-light: #c4a87a;
+  --color-dino-brown-dark: #5a4530;
+  --color-dino-orange: #f5923e;
+  --color-dino-yellow: #f9d74c;
+  --color-dino-blue: #5bb8e8;
+  --color-dino-pink: #f0a0a0;
+  --color-dino-cream: #fef6e4;
+  --color-dino-bg: #e8f5e9;
+
+  --font-display: "Fredoka One", "Nunito", "Baloo 2", sans-serif;
+  --font-body: "Nunito", "Baloo 2", sans-serif;
+}
+
+@font-face {
+  font-family: "Nunito";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/nunito/v26/XRXI3I6Li01BKofiOc5wtlZ2di8HDLshRTY9jo7eTWk.woff2")
+    format("woff2");
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--color-dino-bg);
+  font-family: var(--font-body);
+}
+
+@keyframes breathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+}
+
+@keyframes bounce-gentle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+.animate-breathe {
+  animation: breathe 3s ease-in-out infinite;
+}
+
+.animate-bounce-gentle {
+  animation: bounce-gentle 2s ease-in-out infinite;
+}
+
+.animate-twinkle {
+  animation: twinkle 2s ease-in-out infinite;
+}
+
+@keyframes wiggle {
+  0%, 100% { transform: rotate(0deg); }
+  20% { transform: rotate(-3deg); }
+  40% { transform: rotate(3deg); }
+  60% { transform: rotate(-2deg); }
+  80% { transform: rotate(2deg); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 4px 0 rgba(74, 124, 89, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 12px 4px rgba(74, 124, 89, 0.35);
+  }
+}
+
+.animate-wiggle {
+  animation: wiggle 1.5s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
